@@ -1,9 +1,8 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/BaberFaisal/BaberFaisal/main/ChatGPT%20Image%20Aug%2010%2C%202025%2C%2008_11_22%20AM.png" alt="Faisal Baber - Data Scientist" width="60%">
+  <img src="https://raw.githubusercontent.com/BaberFaisal/BaberFaisal/main/banner.svg" alt="Faisal Baber. Data scientist and ML researcher." width="100%">
 </p>
 
-<h1 align="center">Faisal Baber</h1>
-<p align="center"><b>Data scientist and ML researcher</b><br>Recommender systems · LLM reliability · NLP</p>
+<p align="center">Recommender systems · LLM reliability · NLP</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/datascience-python-excel-tableau-expert"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white" alt="LinkedIn"></a>
